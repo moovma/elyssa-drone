@@ -3,7 +3,7 @@
 A small brushed quadcopter. Elyssa (ESP32-S3, with its on-board IMU) is the flight controller and
 plugs into a carrier PCB that drives 4 motors.
 
-![How the drone is stacked](docs/images/stack.png)
+![The Elyssa drone in Onshape](docs/images/cad_iso.png)
 
 **New here? Read the illustrated [design tour](docs/DESIGN_TOUR.md)**: every part of the drone, with the reason behind it.
 
