@@ -1,0 +1,14 @@
+PLA: one arm with holder and leg: old 2.94 g, new 3.38 g (tube walls, infill not counted)
+  full throttle          breaks at   23.7 ->   64.2 N (2.7x)   stiffness   21.1 ->   48.8 N/mm (2.3x)
+  landing on the foot    breaks at   17.3 ->   50.7 N (2.9x)   stiffness   12.6 ->   37.7 N/mm (3.0x)
+  side hit, holder top   breaks at   10.8 ->   55.4 N (5.1x)   stiffness    7.2 ->   42.8 N/mm (6.0x)
+  head-on hit            breaks at  128.3 ->  156.2 N (1.2x)   stiffness  547.9 ->  863.7 N/mm (1.6x)
+  old: up-down about 263 Hz, sideways/twist about 153 Hz, flat drop on hard floor about 0.04 m
+  new: up-down about 401 Hz, sideways/twist about 375 Hz, flat drop on hard floor about 0.12 m
+ABS: one arm with holder and leg: old 2.47 g, new 2.83 g (tube walls, infill not counted)
+  full throttle          breaks at   15.8 ->   42.8 N (2.7x)   stiffness   13.3 ->   30.9 N/mm (2.3x)
+  landing on the foot    breaks at   11.7 ->   34.2 N (2.9x)   stiffness    8.0 ->   23.9 N/mm (3.0x)
+  side hit, holder top   breaks at    7.2 ->   37.0 N (5.1x)   stiffness    4.5 ->   27.1 N/mm (6.0x)
+  head-on hit            breaks at   85.5 ->  104.1 N (1.2x)   stiffness  347.0 ->  547.0 N/mm (1.6x)
+  old: up-down about 209 Hz, sideways/twist about 122 Hz, flat drop on hard floor about 0.03 m
+  new: up-down about 319 Hz, sideways/twist about 299 Hz, flat drop on hard floor about 0.09 m

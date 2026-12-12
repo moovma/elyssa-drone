@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Elyssa")(type "KiCad")(uri "${KIPRJMOD}/../library/Elyssa.pretty")(options "")(descr "Moovma Elyssa"))
+)

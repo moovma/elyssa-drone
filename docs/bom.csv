@@ -1,0 +1,20 @@
+Qty,Part,Suggested value,Note
+1,Elyssa,v5,flight controller (solder J10 and the header)
+4,Coreless brushed motor,8520 (8.5 x 20 mm),2 clockwise + 2 counter-clockwise
+4,Propeller,65 mm,2 clockwise + 2 counter-clockwise
+4,N-MOSFET,AO3400A (SOT-23),motor switch
+4,Schottky diode,SS34,flyback
+4,Resistor,100 ohm 0603,gate
+4,Resistor,10 k 0603,gate pull-down
+4,Capacitor,100 nF 0603,across each motor
+1,P-MOSFET,AON7407 (check datasheet),power switch
+1,Resistor,100 k 0603,power switch pull-up
+1,Latching push button,any small self-locking type,power button
+2,Capacitor,low-profile polymer or tantalum 220 uF or more,on VBAT_SW; 2.5 mm high or less
+1,Battery connector,BT2.0-type or soldered leads,main battery
+2,Straight pin or wire,about 15 mm,carrier to Elyssa J10
+2,Nylon screw and nylon lock nut,M2 x 18,clamp the stack through Elyssa and carrier
+4,Steel self-tapping screw (pan head),M2 x 6,carrier corners into frame pilot holes 1.7 mm
+4,Motor connector,1.25 mm 2 pin,match the motors you buy
+1,Female header,1 x 11 (x2),Elyssa socket
+1,LiPo battery,1S 600 mAh 25C 802540 (about 41 x 25 x 8 mm),see performance.md

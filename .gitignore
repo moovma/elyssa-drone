@@ -1,0 +1,24 @@
+# Arduino build output (Sketch > Export compiled binary)
+firmware/**/build/
+
+# KiCad local files and backups
+*.kicad_prl
+*-backups/
+*.lck
+fp-info-cache
+*.bak
+*-bak
+_autosave-*
+\#auto_saved_files#
+
+# Python
+__pycache__/
+*.pyc
+
+# Duplicate of elyssa_in_drone.step
+frame/elyssa_in_drone.zip
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
