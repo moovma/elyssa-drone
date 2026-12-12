@@ -20,3 +20,13 @@ plugs into a carrier PCB that drives 4 motors.
 3. Carrier layout, then export its STEP
 4. Frame in Onshape around that STEP and the motors
 5. Flight firmware: motor test (props off), IMU filter, PID, phone control
+
+## License
+
+| What | License | File |
+|---|---|---|
+| Code: firmware, Python scripts, FeatureScript | MIT | [LICENSE](LICENSE) |
+| Hardware: carrier PCB, frame, Elyssa KiCad library | CERN-OHL-P-2.0 | [LICENSE-HARDWARE](LICENSE-HARDWARE) |
+| Documentation, drawings and pictures | CC BY 4.0 | [LICENSE-DOCS](LICENSE-DOCS) |
+
+Copyright (c) 2026 Bejaoui Hamza (Moovma). Free to use, change and sell; please credit Elyssa by Moovma.
